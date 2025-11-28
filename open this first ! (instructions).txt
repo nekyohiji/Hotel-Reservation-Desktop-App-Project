@@ -1,0 +1,32 @@
+Instructions in Hotel Reservations:
+
+1. In MySQL 8.0 with the local host guidelines by Sir Gumboc.
+
+2. Create the database by copy and pasting the content of the create database txt file in the workbench.
+
+3. Make sure to have an internet connection while running.
+
+4. Open the Hotel Reservation Application
+
+5. Avoid making real transactions. 
+
+6. These are the given hr accounts:
+
+Username: hruser1, Password: password1
+Username: hruser2, Password: password2
+Username: hruser3, Password: password3
+Username: hruser4, Password: password4
+Username: hruser5, Password: password5
+Username: hruser6, Password: password6
+Username: hruser7, Password: password7
+Username: hruser8, Password: password8
+Username: hruser9, Password: password9
+Username: hruser10, Password: password10
+
+Thank you
+- JX Hotel
+
+Gregorio / Aron / Riberal
+
+
+
